@@ -1,54 +1,30 @@
 {
- "fetched_at": "2026-12-01T00:27:40+09:00",
+ "fetched_at": "2026-12-01T18:24:30+09:00",
  "meta": {
-  "published_at": "2026-11-30T21:57:22+09:00",
+  "published_at": "2026-12-01T14:57:08+09:00",
   "weather": {
    "source": "気象庁 (via Japan Explorers)",
    "days": [
     {
-     "date": "2026-11-30",
-     "weather": "晴れ時々くもり",
-     "rain_pct": 0
-    },
-    {
      "date": "2026-12-01",
-     "weather": "晴れのち時々くもり",
+     "weather": "晴れ時々くもり",
      "rain_pct": 10
     },
     {
      "date": "2026-12-02",
      "weather": "晴れ時々くもり",
      "rain_pct": 10
+    },
+    {
+     "date": "2026-12-03",
+     "weather": "くもりのち一時雨",
+     "rain_pct": 60
     }
    ]
   },
-  "comment": "京都府は74スポットのうち68か所が見頃、色づき始めが2か所で、見頃の中心は11月中旬〜12月上旬です。貴船神社と北野天満宮は11月22日に見頃との便りがあり、宇治の興聖寺は11月21日に色づき始めと伝わっています。気温は平年より+0.9°Cで1日ほど遅めの予想で、きょうからの3日間は晴れ中心の予報です。"
+  "comment": "京都府は74か所のうち見頃68か所、色づき始め1か所、終盤5か所の見込みで、府内のほぼ全域が見頃です。例年の見頃の中心は11月中旬〜12月上旬。高山寺や曼殊院、実相院、常照皇寺は12月1日までの予想で、清水寺や金閣寺(鹿苑寺)、仁和寺などは12月2日ごろまでの見込みです。11月24日には三千院など洛北の紅葉の様子が紹介されました。平年より+1.1°Cで1日ほど遅めです。1〜2日は晴れ間の予報で、3日は雨の予報です。"
  },
  "observations": [
-  {
-   "source": "japan_explorers",
-   "source_key": "笠置山",
-   "name_ja": "笠置山",
-   "url": "https://www.japan-explorers.com/scenic-spot/%e7%ac%a0%e7%bd%ae%e5%b1%b1/",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 3,
-   "stage_hi": 4,
-   "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 100.0,
-   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
-   "forecast_start": "2026-11-16",
-   "forecast_end": "2026-11-30",
-   "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
-   "comment": "高山植物の咲く7〜8月と、紅葉の秋が登山適期です。",
-   "extra": {
-    "basis": "見頃",
-    "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
-   }
-  },
   {
    "source": "japan_explorers",
    "source_key": "高山寺",
@@ -59,18 +35,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
-   "comment": "山あいの寺だけに、新緑の四月と紅葉の十一月がとくに訪ねがいのある時季です。",
+   "published_at": "2026-12-01T14:57:08+09:00",
+   "comment": "京都の高山寺は12月1日までの見頃の見込みです。新緑と並んで紅葉が見どころとされる山あいの寺です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -83,18 +59,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
-   "comment": "初詣の正月、新緑、紅葉の頃に多くの参拝者が訪れます。",
+   "published_at": "2026-12-01T14:57:08+09:00",
+   "comment": "京都の曼殊院は12月1日までの見頃の見込みです。例年は11月中旬〜11月下旬が見頃で、まもなく見納めを迎える予想です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -107,18 +83,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
-   "comment": "11月中旬〜下旬の床もみじが目当て 紅葉は例年11月中旬〜11月下旬。",
+   "published_at": "2026-12-01T14:57:08+09:00",
+   "comment": "実相院は12月1日までの見頃の見込みで、床もみじを目当てにする人が多い時期です。例年は11月中旬が見頃とされています。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -131,18 +107,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -155,18 +131,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -179,18 +155,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -203,18 +179,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -227,18 +203,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -251,18 +227,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -275,18 +251,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -299,18 +275,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -323,18 +299,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -347,18 +323,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -371,18 +347,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 97.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-17",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -395,18 +371,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 96.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 100.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-01",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "サツキは5月下旬、紅葉は11月下旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -419,17 +395,17 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -442,14 +418,14 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 93.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-20",
    "forecast_end": "2026-12-02",
    "observed_basis": "дата наблюдения не указана (есть только дата новости)",
    "published_at": "2026-11-22",
-   "comment": "11月22日に見頃の紅葉を楽しむ散策の便りがありました。12月2日ごろまでの見込みです。",
+   "comment": "貴船神社は11月22日に見頃の紅葉を歩く映像が公開されました。予想では12月2日ごろまで見頃が続く見込みです。",
    "extra": {
     "basis": "見頃・ニュース確認",
     "news": {
@@ -457,7 +433,7 @@
      "title": "[紅葉-4K-HDR] 秋の京都・絶景さんぽ🍁 貴船口駅から貴船神社まで見頃の紅葉狩りウォーク【2026年11月】",
      "url": "https://www.youtube.com/watch?v=CS0AzWGQeTc"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -470,18 +446,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "桜の4月と紅葉の11月は、金閣まわりの彩りがとくに映える時期です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -494,18 +470,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "新緑の4月と紅葉の11月が、東山のふもとを歩く絶好の季節です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -518,18 +494,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "桜の4月と紅葉の11月が、境内をめぐるのにとくに美しい時期です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -542,18 +518,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "石庭を静かに眺めるなら、新緑の4月と紅葉の11月がとくに向いています。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -566,18 +542,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "山裾の静かな寺域は、桜の4月と紅葉の11月がとくに歩きどころです。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -590,18 +566,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "新緑と花の4月、紅葉に染まる11月がとくに訪ねがいのある時期です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -614,18 +590,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "見ごろや開放状況は現地の最新情報をご確認ください。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -638,14 +614,14 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 93.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-20",
    "forecast_end": "2026-12-02",
    "observed_basis": "дата наблюдения не указана (есть только дата новости)",
    "published_at": "2026-11-22",
-   "comment": "御土居のもみじ苑の公開は例年10月下旬〜12月上旬 紅葉は例年11月中旬〜12月...",
+   "comment": "北野天満宮は12月2日ごろまで見頃の予想です。御土居のもみじ苑の公開は例年12月上旬ごろまでとされています。",
    "extra": {
     "basis": "見頃・ニュース確認",
     "news": {
@@ -653,7 +629,7 @@
      "title": "#北野天満宮 #京都 #京都観光 #もみじ #モミジ #モミジの見頃 #紅葉 #紅葉の名所 #秋 #秋の風景 #kyot...",
      "url": "https://www.youtube.com/watch?v=TdTKrdVZeYs"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -666,18 +642,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "通年",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -690,17 +666,17 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -713,18 +689,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 94.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 97.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-18",
    "forecast_end": "2026-12-02",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "春は桜、初夏は新緑、秋は紅葉",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -737,18 +713,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "桜の4月と紅葉の11月は、鳳凰堂まわりの眺めがとくに際立ちます。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -761,18 +737,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "桜の4月と紅葉の11月、境内の伽藍がひときわ映える時期です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -785,18 +761,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "桜の4月と紅葉の11月が、京都のまち歩きとあわせて訪ねやすい時期。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -809,18 +785,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "参拝には桜のころの4月と、紅葉が色づく11月がとくにおすすめです。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -833,18 +809,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "参拝は桜の4月と、紅葉が色づく11月がとくに気持ちのよい時季です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -857,18 +833,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "新緑の4月と紅葉の11月は、大沢池の眺めがとくに美しくなります。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -881,18 +857,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "苔が瑞々しい4月と、紅葉が庭を彩る11月がとくに美しい季節です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -905,18 +881,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "石庭を眺めるなら、新緑の4月と紅葉の11月がとくに美しい時期です。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -929,18 +905,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "春の芽吹きと秋の紅葉の頃が散策に適しています。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -953,18 +929,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "見ごろや開放状況は現地の最新情報をご確認ください。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -977,18 +953,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 91.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 94.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-19",
    "forecast_end": "2026-12-03",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "見ごろや開放状況は現地の最新情報をご確認ください。",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1001,15 +977,15 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 87.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 90.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-04",
    "observed_at": "2026-11-21",
    "observed_basis": "дата из заголовка новости/видео",
    "published_at": "2026-11-24",
-   "comment": "緑が深まる6月と、大原の山里が色づく11月がとくに訪れどきです。紅葉は例年11月...",
+   "comment": "三千院は11月24日に、大原の紅葉をめぐる様子が紹介されました。予想では12月4日ごろまで見頃が続く見込みです。",
    "extra": {
     "basis": "見頃・ニュース確認",
     "news": {
@@ -1017,7 +993,7 @@
      "title": "(2026/11/21)紅葉の京都・大原、三千院・実光院・洛北、三明院をめぐる(速報版・8K)#kyoto #京都 #a...",
      "url": "https://www.youtube.com/watch?v=dYZEyTaYxkI"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1030,8 +1006,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 87.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 90.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-04",
@@ -1045,7 +1021,7 @@
      "title": "最新11/24🍁京都の紅葉見頃状況😍🍁#東福寺 #瑠璃光院 #永観堂 見頃ですよ〜😍✨ #京都紅葉 #紅葉スポット #京...",
      "url": "https://www.youtube.com/watch?v=AZjb9tv-87Q"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1058,8 +1034,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 87.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 90.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-04",
@@ -1074,7 +1050,7 @@
      "title": "(2026/11/22)紅葉の京都・洛北をめぐる(速報版・8K)#kyoto #京都 #autumncolors",
      "url": "https://www.youtube.com/watch?v=3IVwGGdGbZc"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1087,8 +1063,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 83.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 87.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-23",
    "forecast_end": "2026-12-05",
@@ -1103,36 +1079,7 @@
      "title": "2026/11/21 神護寺賞紅葉",
      "url": "https://www.youtube.com/watch?v=UTT-ut-jVp4"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
-   }
-  },
-  {
-   "source": "japan_explorers",
-   "source_key": "真如堂",
-   "name_ja": "真如堂",
-   "url": "https://www.japan-explorers.com/scenic-spot/%e7%9c%9f%e5%a6%82%e5%a0%82/",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 3,
-   "stage_hi": 4,
-   "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 83.0,
-   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
-   "forecast_start": "2026-11-23",
-   "forecast_end": "2026-12-05",
-   "observed_at": "2026-11-25",
-   "observed_basis": "дата из заголовка новости/видео",
-   "published_at": "2026-11-25",
-   "comment": "紅葉は例年11月中旬〜12月上旬",
-   "extra": {
-    "basis": "見頃・ニュース確認",
-    "news": {
-     "date": "2026-11-25",
-     "title": "京都紅葉最新10(11.25撮影)見頃!清水寺/今熊野観音寺/東福寺/真如堂/栄摂院",
-     "url": "https://www.youtube.com/watch?v=wdp_Z2fhFsY"
-    },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1145,8 +1092,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 80.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-25",
    "forecast_end": "2026-12-07",
@@ -1160,7 +1107,7 @@
      "title": "東福寺は見頃 11月27日|清水寺・知恩院・青蓮院 京都紅葉速報2026 #京都紅葉 #東福寺 #shorts",
      "url": "https://www.youtube.com/watch?v=lNmfOyZWdms"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1173,8 +1120,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 80.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-25",
    "forecast_end": "2026-12-07",
@@ -1189,7 +1136,7 @@
      "title": "京都紅葉最新11(11.27撮影)嵐山・嵯峨野エリア/天龍寺/宝厳院/常寂光寺/宝筐院(ほうきょういん)",
      "url": "https://www.youtube.com/watch?v=d5eag9AlwJM"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1202,8 +1149,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 73.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 77.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-26",
    "forecast_end": "2026-12-08",
@@ -1218,35 +1165,7 @@
      "title": "京都・二条城の紅葉、今が見頃!|2026年11月27日",
      "url": "https://www.youtube.com/watch?v=2FTo3EtH7Bc"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
-   }
-  },
-  {
-   "source": "japan_explorers",
-   "source_key": "醍醐寺",
-   "name_ja": "醍醐寺",
-   "url": "https://www.japan-explorers.com/scenic-spot/%e9%86%8d%e9%86%90%e5%af%ba/",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 3,
-   "stage_hi": 4,
-   "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 73.0,
-   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
-   "forecast_start": "2026-11-26",
-   "forecast_end": "2026-12-08",
-   "observed_basis": "дата наблюдения не указана (есть только дата новости)",
-   "published_at": "2026-11-28",
-   "comment": "「醍醐の花見」で知られる4月の桜と、11月の紅葉が見ごたえがあります。",
-   "extra": {
-    "basis": "見頃・ニュース確認",
-    "news": {
-     "date": "2026-11-28",
-     "title": "【4K】京都醍醐寺の紅葉見頃速報🍁11/25🍁夜のライトアップ🍁国宝・五重塔と幻想的な夜|声明・護摩祈願の特別体験【20...",
-     "url": "https://www.youtube.com/watch?v=2ij-FbQnRTI"
-    },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1259,8 +1178,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 73.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 77.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-26",
    "forecast_end": "2026-12-08",
@@ -1275,36 +1194,7 @@
      "title": "圓光寺は見頃 11月28日|雨の詩仙堂・金福寺 京都紅葉速報2026 #京都紅葉 #圓光寺 #shorts",
      "url": "https://www.youtube.com/watch?v=RshpaGSdjnc"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
-   }
-  },
-  {
-   "source": "japan_explorers",
-   "source_key": "毘沙門堂",
-   "name_ja": "毘沙門堂",
-   "url": "https://www.japan-explorers.com/scenic-spot/%e6%af%98%e6%b2%99%e9%96%80%e5%a0%82/",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 3,
-   "stage_hi": 4,
-   "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 73.0,
-   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
-   "forecast_start": "2026-11-26",
-   "forecast_end": "2026-12-08",
-   "observed_at": "2026-11-27",
-   "observed_basis": "дата из заголовка новости/видео",
-   "published_at": "2026-11-28",
-   "comment": "11月下旬の落葉期が敷きもみじの狙い目 紅葉は例年11月中旬〜11月下旬。",
-   "extra": {
-    "basis": "見頃・ニュース確認",
-    "news": {
-     "date": "2026-11-28",
-     "title": "きょうの京都 2026/11/27 山科・毘沙門堂の紅葉 Autumn leaves at Bishamon-do Te...",
-     "url": "https://www.youtube.com/watch?v=PVBRdYsSuz4"
-    },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1317,8 +1207,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 70.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 73.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-09",
@@ -1332,7 +1222,7 @@
      "title": "【2026京都紅葉】見頃の嵐山!混雑を避けて楽しむ紅葉散歩!川沿い〜嵐山公園・天龍寺🍁Vlog",
      "url": "https://www.youtube.com/watch?v=Rr6Q5onENRY"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1345,8 +1235,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 70.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 73.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-09",
@@ -1361,7 +1251,7 @@
      "title": "【京都紅葉速報2026】長岡京 光明寺は見頃 11月29日の色づき|もみじ参道と柳谷観音 上書院 4K",
      "url": "https://www.youtube.com/watch?v=A_beLs3yAT0"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1374,8 +1264,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 70.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 73.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-09",
@@ -1390,7 +1280,7 @@
      "title": "2026/11/27 (金) 🍁京都の秋が最高潮!!🍁 ついに紅葉見頃を迎えた『南禅寺』境内を染める色鮮やかな秋の絶景に...",
      "url": "https://www.youtube.com/watch?v=6PJTH2Pa3Pg"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1403,8 +1293,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 70.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 73.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-09",
@@ -1418,7 +1308,7 @@
      "title": "まだまだ見頃🤩🚃🍁京都【もみじのトンネル】Kyoto [momiji Tunnel] #京都 #紅葉 #もみじのトンネル...",
      "url": "https://www.youtube.com/watch?v=MY4185G4m-0"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1431,8 +1321,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 67.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-28",
    "forecast_end": "2026-12-10",
@@ -1446,7 +1336,35 @@
      "title": "kyoto 【永観堂】紅葉の永観堂と言われるほど素晴らしい紅葉🍁を観る事が出来ました。最高の紅葉🍁真っ赤っか🍁見頃です ...",
      "url": "https://www.youtube.com/watch?v=c7SC_ESQIfs"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
+   }
+  },
+  {
+   "source": "japan_explorers",
+   "source_key": "醍醐寺",
+   "name_ja": "醍醐寺",
+   "url": "https://www.japan-explorers.com/scenic-spot/%e9%86%8d%e9%86%90%e5%af%ba/",
+   "status_original": "見頃",
+   "status": "PEAK",
+   "stage_lo": 3,
+   "stage_hi": 4,
+   "data_type": "news",
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
+   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
+   "forecast_start": "2026-11-28",
+   "forecast_end": "2026-12-10",
+   "observed_basis": "дата наблюдения не указана (есть только дата новости)",
+   "published_at": "2026-11-30",
+   "comment": "「醍醐の花見」で知られる4月の桜と、11月の紅葉が見ごたえがあります。",
+   "extra": {
+    "basis": "見頃・ニュース確認",
+    "news": {
+     "date": "2026-11-30",
+     "title": "醍醐寺の紅葉が素敵すぎた🍁😍11/30/2026 #醍醐寺 #紅葉見頃 #京都紅葉",
+     "url": "https://www.youtube.com/watch?v=MCghd-3GJWs"
+    },
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1459,8 +1377,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 67.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-28",
    "forecast_end": "2026-12-10",
@@ -1474,7 +1392,36 @@
      "title": "曇り空、紅葉🍁見頃のけいはんな記念公園に行って来ました。 最後迄のご視聴宜しくお願いしますね。高評価チャンネル登録コメン...",
      "url": "https://www.youtube.com/watch?v=-91iJDxSgCE"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
+   }
+  },
+  {
+   "source": "japan_explorers",
+   "source_key": "毘沙門堂",
+   "name_ja": "毘沙門堂",
+   "url": "https://www.japan-explorers.com/scenic-spot/%e6%af%98%e6%b2%99%e9%96%80%e5%a0%82/",
+   "status_original": "見頃",
+   "status": "PEAK",
+   "stage_lo": 3,
+   "stage_hi": 4,
+   "data_type": "news",
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
+   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
+   "forecast_start": "2026-11-28",
+   "forecast_end": "2026-12-10",
+   "observed_at": "2026-11-30",
+   "observed_basis": "дата из заголовка новости/видео",
+   "published_at": "2026-11-30",
+   "comment": "11月下旬の落葉期が敷きもみじの狙い目 紅葉は例年11月中旬〜11月下旬。",
+   "extra": {
+    "basis": "見頃・ニュース確認",
+    "news": {
+     "date": "2026-11-30",
+     "title": "【速報】毘沙門堂 京都紅葉2026.11.30|今が見頃! | Kyoto Autumn Leaves",
+     "url": "https://www.youtube.com/watch?v=6ijl5FVNrOU"
+    },
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1487,8 +1434,8 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 67.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-28",
    "forecast_end": "2026-12-10",
@@ -1502,7 +1449,35 @@
      "title": "【京都】11月下旬の紅葉が見頃|大徳寺・今宮神社の晩秋",
      "url": "https://www.youtube.com/watch?v=2o2i57OmPcI"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
+   }
+  },
+  {
+   "source": "japan_explorers",
+   "source_key": "真如堂",
+   "name_ja": "真如堂",
+   "url": "https://www.japan-explorers.com/scenic-spot/%e7%9c%9f%e5%a6%82%e5%a0%82/",
+   "status_original": "見頃",
+   "status": "PEAK",
+   "stage_lo": 3,
+   "stage_hi": 4,
+   "data_type": "news",
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 70.0,
+   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
+   "forecast_start": "2026-11-28",
+   "forecast_end": "2026-12-10",
+   "observed_basis": "дата наблюдения не указана (есть только дата новости)",
+   "published_at": "2026-11-30",
+   "comment": "紅葉は例年11月中旬〜12月上旬",
+   "extra": {
+    "basis": "見頃・ニュース確認",
+    "news": {
+     "date": "2026-11-30",
+     "title": "密かに穴場の京都真如堂の紅葉🍁が見頃寸前 #京都 #観光",
+     "url": "https://www.youtube.com/watch?v=9-rF7zbF_ZA"
+    },
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1515,18 +1490,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 85.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 86.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-12",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "深緑と水しぶきが涼しい7〜8月が舟遊びの好期。紅葉は例年10月下旬〜12月上旬(...",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1539,18 +1514,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 79.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1563,18 +1538,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 79.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1587,18 +1562,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 79.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1611,18 +1586,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 79.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜12月上旬。期間中は夜間ライトアップあり",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1635,18 +1610,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 85.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 86.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-12",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年10月下旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1659,18 +1634,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 77.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 79.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-22",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1683,18 +1658,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 69.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 71.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月下旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1707,18 +1682,42 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 69.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 71.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月下旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
+   }
+  },
+  {
+   "source": "japan_explorers",
+   "source_key": "興聖寺(宇治)",
+   "name_ja": "興聖寺(宇治)",
+   "url": "https://www.japan-explorers.com/scenic-spot/%e8%88%88%e8%81%96%e5%af%ba%ef%bc%88%e5%ae%87%e6%b2%bb%ef%bc%89/",
+   "status_original": "見頃",
+   "status": "PEAK",
+   "stage_lo": 3,
+   "stage_hi": 4,
+   "data_type": "model",
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 71.0,
+   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
+   "forecast_start": "2026-11-27",
+   "forecast_end": "2026-12-11",
+   "observed_basis": "модель, наблюдения нет",
+   "published_at": "2026-12-01T14:57:08+09:00",
+   "comment": "紅葉は例年11月下旬〜12月上旬",
+   "extra": {
+    "basis": "見頃",
+    "news": null,
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1731,47 +1730,18 @@
    "stage_lo": 3,
    "stage_hi": 4,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 69.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 71.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-27",
    "forecast_end": "2026-12-11",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月下旬〜12月上旬",
    "extra": {
     "basis": "見頃",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
-   }
-  },
-  {
-   "source": "japan_explorers",
-   "source_key": "興聖寺(宇治)",
-   "name_ja": "興聖寺(宇治)",
-   "url": "https://www.japan-explorers.com/scenic-spot/%e8%88%88%e8%81%96%e5%af%ba%ef%bc%88%e5%ae%87%e6%b2%bb%ef%bc%89/",
-   "status_original": "色づき始め",
-   "status": "STARTING",
-   "stage_lo": 1,
-   "stage_hi": 3,
-   "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 46.0,
-   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
-   "forecast_start": "2026-12-01",
-   "forecast_end": "2026-12-15",
-   "observed_at": "2026-11-19",
-   "observed_basis": "дата из заголовка новости/видео",
-   "published_at": "2026-11-21",
-   "comment": "11月21日に紅葉が色づき始めたとの便りがありました。特別公開の期間中で、12月初めから15日にかけて見頃の見込みです。",
-   "extra": {
-    "basis": "色づき始め・ニュース確認",
-    "news": {
-     "date": "2026-11-21",
-     "title": "紅葉が色づき始め宇治『興聖寺』寛永行幸400年特別公開11月19日〜12月6日(日)宇治川東側 #興聖寺 #宇治川 #寛...",
-     "url": "https://www.youtube.com/watch?v=-_ZCW_wDmIo"
-    },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1784,8 +1754,8 @@
    "stage_lo": 1,
    "stage_hi": 3,
    "data_type": "news",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 14.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 18.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-12-09",
    "forecast_end": "2026-12-23",
@@ -1799,7 +1769,7 @@
      "title": "東福寺と即宗院の紅葉|通天橋と静寂の庭園 Tofukuji & Sokushuin, Kyoto in Autumn、J...",
      "url": "https://www.youtube.com/watch?v=mxf1jMmTlTU"
     },
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1812,18 +1782,18 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 64.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 60.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-12",
    "forecast_end": "2026-11-21",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "紅葉は例年11月中旬",
    "extra": {
     "basis": "落葉・終盤",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1836,17 +1806,17 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 80.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 76.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-11",
    "forecast_end": "2026-11-25",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "extra": {
     "basis": "落葉・終盤",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1859,18 +1829,18 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 96.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 92.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-15",
    "forecast_end": "2026-11-29",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "見ごろや開放状況は現地の最新情報をご確認ください。",
    "extra": {
     "basis": "落葉・終盤",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   },
   {
@@ -1883,18 +1853,42 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "model",
-   "fetched_at": "2026-12-01T00:27:40+09:00",
-   "percent": 96.0,
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 92.0,
    "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
    "forecast_start": "2026-11-15",
    "forecast_end": "2026-11-29",
    "observed_basis": "модель, наблюдения нет",
-   "published_at": "2026-11-30T21:57:22+09:00",
+   "published_at": "2026-12-01T14:57:08+09:00",
    "comment": "秋は夜間の特別拝観「秋の夜灯り」(2025年は11月8日〜12月7日)",
    "extra": {
     "basis": "落葉・終盤",
     "news": null,
-    "page_updated": "2026-11-30T21:57:22+09:00"
+    "page_updated": "2026-12-01T14:57:08+09:00"
+   }
+  },
+  {
+   "source": "japan_explorers",
+   "source_key": "笠置山",
+   "name_ja": "笠置山",
+   "url": "https://www.japan-explorers.com/scenic-spot/%e7%ac%a0%e7%bd%ae%e5%b1%b1/",
+   "status_original": "終盤・落葉",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
+   "data_type": "model",
+   "fetched_at": "2026-12-01T18:24:30+09:00",
+   "percent": 96.0,
+   "percent_meaning": "позиция в прогнозном окне сезона по модели Japan Explorers — НЕ доля красных листьев",
+   "forecast_start": "2026-11-16",
+   "forecast_end": "2026-11-30",
+   "observed_basis": "модель, наблюдения нет",
+   "published_at": "2026-12-01T14:57:08+09:00",
+   "comment": "高山植物の咲く7〜8月と、紅葉の秋が登山適期です。",
+   "extra": {
+    "basis": "落葉・終盤",
+    "news": null,
+    "page_updated": "2026-12-01T14:57:08+09:00"
    }
   }
  ]
