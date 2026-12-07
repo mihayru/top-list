@@ -1,7 +1,7 @@
 {
- "fetched_at": "2026-12-07T12:31:12+09:00",
+ "fetched_at": "2026-12-08T00:21:55+09:00",
  "meta": {
-  "published_at": "2026-12-04T18:34:38+09:00"
+  "published_at": "2026-12-07T20:00:46+09:00"
  },
  "observations": [
   {
@@ -14,11 +14,11 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "京都駅周辺",
    "observed_at": "2026-12-02",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "五重塔を望む 見頃です。 / 瓢箪池まわり 少し散っていますが、まだ見頃です。 / 瓢箪池から五重塔を望む 少し散っていますが、まだ見頃です。 / 境内全体に見頃が続いています。",
    "photos": [
     {
@@ -62,47 +62,42 @@
    "source_key": "shorenin",
    "name_ja": "青蓮院門跡",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "祇園・東山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "相阿弥の庭 見頃です。 / 宸殿横 見頃です。 / 霧島の庭 一部では見頃です。 / 霧島の庭 散り始め。 / 霧島の庭 “モミジの絨毯”が綺麗です。 / 参道 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "相阿弥の庭 散り始め。 / 宸殿横 散りが進んでいます。 / 霧島の庭 散りが進んでいます。 / 霧島の庭 “モミジの絨毯”が綺麗です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin1.jpg",
-     "caption": "相阿弥の庭 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1205syoren1.jpg",
+     "caption": "相阿弥の庭 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin2.jpg",
-     "caption": "宸殿横 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1205syoren2.jpg",
+     "caption": "相阿弥の庭 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin3.jpg",
-     "caption": "霧島の庭 一部では見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1205syoren3.jpg",
+     "caption": "宸殿横 散りが進んでいます。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin4.jpg",
-     "caption": "霧島の庭 散り始め。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1205syoren4.jpg",
+     "caption": "霧島の庭 散りが進んでいます。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin5.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1205syoren5.jpg",
      "caption": "霧島の庭 “モミジの絨毯”が綺麗です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046pm-img/2_1202syorenin6.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -120,42 +115,37 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "祇園・東山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "潮音庭 見頃です。 / 方丈北 少し散ってきましたが、まだ楽しめそう。 / 三門前 見頃です。 / 法堂横 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "潮音庭 見頃です。 / 潮音庭 少し散っていますが、まだ見頃です。 / 方丈北 散り始め。 / 法堂横 見頃です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken1.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1205kenninji1.jpg",
      "caption": "潮音庭 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken2.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1205kenninji2.jpg",
      "caption": "潮音庭 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken3.jpg",
-     "caption": "潮音庭 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1205kenninji3.jpg",
+     "caption": "潮音庭 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken4.jpg",
-     "caption": "方丈北 少し散ってきましたが、まだ楽しめそう。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1205kenninji4.jpg",
+     "caption": "方丈北 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken5.jpg",
-     "caption": "三門前 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1202ken6.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046si-img/2_1205kenninji5.jpg",
      "caption": "法堂横 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -168,42 +158,37 @@
    "source_key": "kodaiji",
    "name_ja": "高台寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "祇園・東山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "方丈前庭 見頃です。 / 中門横 見頃です。 / 開山堂横の臥龍池 見頃です。 / 開山堂前 見頃です。 / 雲居庵前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "中門横 見頃です。 / 遺芳庵まわり 散り始め。 / 方丈前庭 散り始め。 / 開山堂横の臥龍池 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1202kodaiji1.jpg",
-     "caption": "方丈前庭 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1202kodaiji2.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1205kodaiji1.jpg",
      "caption": "中門横 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1202kodaiji3.jpg",
-     "caption": "開山堂横の臥龍池 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1205kodaiji2.jpg",
+     "caption": "遺芳庵まわり 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1202kodaiji4.jpg",
-     "caption": "開山堂前 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1205kodaiji3.jpg",
+     "caption": "方丈前庭 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1202kodaiji5.jpg",
-     "caption": "雲居庵前 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046r1-img/2_1205kodaiji4.jpg",
+     "caption": "開山堂横の臥龍池 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -221,11 +206,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "祇園・東山",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "展望台から境内を望む 散り始め。 / 枯山水庭園 一気に散っています。 / 大日堂前 まだ楽しめそうなモミジもあります。 / 境内全体に散り始めています。",
    "photos": [
     {
@@ -264,11 +249,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "祇園・東山",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "本堂を望む 散り始め。 / 本堂下あたり 散り始め。 / 子安塔あたりから本堂を望む まだ見頃のモミジがあります。 / 放生池まわり 散り始め。",
    "photos": [
     {
@@ -307,11 +292,11 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "北野天満宮・二条城",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "展望所から本殿を望む 見頃です。 / 苑内全体に見頃です。 / 鶯橋まわり 見頃です。 / 紙屋川沿い 見頃です。",
    "photos": [
     {
@@ -350,47 +335,37 @@
    "source_key": "nijojo",
    "name_ja": "元離宮 二条城",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "北野天満宮・二条城",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "天守跡から城内を望む 見頃です。 / 椿の道 見頃です。 / 城内全体に見頃です。 / 清流園の南側小径 見頃です。 / 清流園 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "天守跡から城内を望む 少し散っていますが、まだ見頃です。 / 椿の道 少し散っていますが、まだ見頃です。 / 見頃が続くエリアもあります。 / 清流園の南側小径 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo1.jpg",
-     "caption": "天守跡から城内を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1205nijyo1.jpg",
+     "caption": "天守跡から城内を望む 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo2.jpg",
-     "caption": "椿の道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1205nijyo2.jpg",
+     "caption": "椿の道 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo3.jpg",
-     "caption": "城内全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1205nijyo3.jpg",
+     "caption": "見頃が続くエリアもあります。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo4.jpg",
-     "caption": "城内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo5.jpg",
-     "caption": "清流園の南側小径 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1203nijyo6.jpg",
-     "caption": "清流園 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000422k-img/3_1205nijyo4.jpg",
+     "caption": "清流園の南側小径 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -403,42 +378,35 @@
    "source_key": "genkouan",
    "name_ja": "源光庵",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "上賀茂神社・大徳寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "悟りの窓と迷いの窓 散り始め。 / 「悟りの窓と迷いの窓」の奥のモミジ 散り始め。 / 鶴亀の庭 散り始め。 / 山門横 見頃です。 / 参道 少し散り始めていますがまだ見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "悟りの窓と迷いの窓 見頃終了です。 / 「悟りの窓と迷いの窓」の奥 “モミジの絨毯”が広がります。 / 山門前 もう少し楽しめそうなモミジがあります。 / 参道 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/1203genkoan1.jpg",
-     "caption": "悟りの窓と迷いの窓 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/4_1207genkoan1.jpg",
+     "caption": "悟りの窓と迷いの窓 見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/1203genkoan2.jpg",
-     "caption": "「悟りの窓と迷いの窓」の奥のモミジ 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/4_1207genkoan2.jpg",
+     "caption": "「悟りの窓と迷いの窓」の奥 “モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/1203gen5.jpg",
-     "caption": "鶴亀の庭 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/4_1207genkoan3.jpg",
+     "caption": "山門前 もう少し楽しめそうなモミジがあります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/1203genkoan3.jpg",
-     "caption": "山門横 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/1203genkoan4.jpg",
-     "caption": "参道 少し散り始めていますがまだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000h9qp-img/4_1207genkoan4.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -451,42 +419,35 @@
    "source_key": "joshoji",
    "name_ja": "常照寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "上賀茂神社・大徳寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂横 ”モミジの絨毯”が綺麗です。 / 本堂裏 散り始め。 / 帯塚 散り始め。 / 遺芳庵まわり 見頃です。 / 参道 散り始めですが、まだ見頃のモミジもあります。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "遺芳庵まわり 散り始め。 / 本堂横 “モミジの絨毯”が綺麗です。 / 帯塚 散りが進み、見頃終了です。 / 本堂前 散りが進み、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/1203jyosyoji2.jpg",
-     "caption": "本堂横 ”モミジの絨毯”が綺麗です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/4_1207jyosyoji1.jpg",
+     "caption": "遺芳庵まわり 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/1203jyosyoji1.jpg",
-     "caption": "本堂裏 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/4_1207jyosyoji2.jpg",
+     "caption": "本堂横 “モミジの絨毯”が綺麗です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/1203jyosyoji3.jpg",
-     "caption": "帯塚 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/4_1207jyosyoji3.jpg",
+     "caption": "帯塚 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/1203jyosyoji4.jpg",
-     "caption": "遺芳庵まわり 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/1203jyosyoji5.jpg",
-     "caption": "参道 散り始めですが、まだ見頃のモミジもあります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ty-img/4_1207jyosyoji4.jpg",
+     "caption": "本堂前 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -504,11 +465,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "仁王門まわり 散り始め。 / 仁王門前の参道 散り始め。 / “散りもみじ”が綺麗です。 / 本堂付近 散り始め。 / 多宝塔まわり 散り始め。",
    "photos": [
     {
@@ -547,47 +508,37 @@
    "source_key": "tenryuji",
    "name_ja": "天龍寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "曹源池庭園 見頃が続いています。 / 望京の丘 見頃です。 / 大方丈横 見頃です。 / 北門付近 見頃です。 / 平和観音前 見頃です。 / 庫裏前の参道 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "大方丈横 散り始めですが、もう少し楽しめそう。 / 望京の丘 散りが進んでいます。 / 庫裏前の参道 散りが進んでいます。 / 曹源池庭園 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten1.jpg",
-     "caption": "曹源池庭園 見頃が続いています。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1206tenryu1.jpg",
+     "caption": "大方丈横 散り始めですが、もう少し楽しめそう。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten2.jpg",
-     "caption": "望京の丘 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1206tenryu2.jpg",
+     "caption": "望京の丘 散りが進んでいます。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten3.jpg",
-     "caption": "大方丈横 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1206tenryu3.jpg",
+     "caption": "庫裏前の参道 散りが進んでいます。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten4.jpg",
-     "caption": "北門付近 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten5.jpg",
-     "caption": "平和観音前 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1202ten6.jpg",
-     "caption": "庫裏前の参道 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049x0-img/5_1206tenryu4.jpg",
+     "caption": "曹源池庭園 全体に散り、見頃終了です。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -605,11 +556,11 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
    "observed_at": "2026-12-02",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "獅子吼の庭 少し散っていますが、まだ見頃です。 / 獅子吼の庭 苦海まわり 見頃です。 / 書院前 見頃です。 / 庭園全体に見頃です。 / 参道 見頃です。",
    "photos": [
     {
@@ -658,11 +609,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "庭園全体に散り始めています。 / 本堂前 “モミジの絨毯”が広がります。 / 本堂から庭園を望む 散り始めですが、まだ楽しめそう。 / 本堂前 まだ見頃のモミジもあります。",
    "photos": [
     {
@@ -701,47 +652,37 @@
    "source_key": "seiryoji",
    "name_ja": "清凉寺[嵯峨釈迦堂]",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "多宝塔まわり 見頃です。 / 山門横の土塀沿い 見頃です。 / 弁天堂 見頃です。 / 方丈庭園 少し散っていますが、まだ見頃です。 / 本堂横 見頃です。 / 阿弥陀堂前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "阿弥陀堂前 散り始め。 / 山門横の土塀沿い 散り始め。 / 多宝塔まわり 散り始め。 / 方丈庭園 散りが進み、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji1_tahoto.jpg",
-     "caption": "多宝塔まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1206seiryoji1.jpg",
+     "caption": "阿弥陀堂前 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji2.jpg",
-     "caption": "山門横の土塀沿い 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1206seiryoji2.jpg",
+     "caption": "山門横の土塀沿い 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji3.jpg",
-     "caption": "弁天堂 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1206seiryoji3.jpg",
+     "caption": "多宝塔まわり 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji4.jpg",
-     "caption": "方丈庭園 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji5.jpg",
-     "caption": "本堂横 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1203seiryoji6.jpg",
-     "caption": "阿弥陀堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a2u-img/5_1206seiryoji4.jpg",
+     "caption": "方丈庭園 散りが進み、見頃終了です。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -754,42 +695,37 @@
    "source_key": "daikakuji",
    "name_ja": "旧嵯峨御所 大本山 大覚寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "大沢池まわり 見頃です。 / 心経宝塔付近 見頃です。 / 名古曽橋付近 見頃です。 / もみじロード 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "もみじロード 散り始め。 / 大沢池まわり 全体には散り始めですが、まだ見頃のモミジもあります。 / 名古曽の滝跡付近 見頃です。 / 心経宝塔前 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1202daikakuji1.jpg",
-     "caption": "大沢池まわり 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1206daikakuji1.jpg",
+     "caption": "もみじロード 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1202daikakuji2.jpg",
-     "caption": "大沢池まわり 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1206daikakuji2.jpg",
+     "caption": "大沢池まわり 全体には散り始めですが、まだ見頃のモミジもあります。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1202daikakuji3.jpg",
-     "caption": "心経宝塔付近 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1206daikakuji3.jpg",
+     "caption": "名古曽の滝跡付近 見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1202daikakuji4.jpg",
-     "caption": "名古曽橋付近 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1202daikakuji5.jpg",
-     "caption": "もみじロード 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004a1f-img/5_1206daikakuji4.jpg",
+     "caption": "心経宝塔前 散り始め。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -802,47 +738,35 @@
    "source_key": "nisonin",
    "name_ja": "二尊院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "参道 見頃です。 / 参道 少し散り始めていますが、まだ見頃です。 / 本堂横の庭園 少し散り始めていますが、まだ見頃です。 / 黒門前 散り始め。 / 本堂前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "参道 散りが進み、終了が近い。 / 勅使門前 散りが進み、終了が近い。 / 角倉了以像 足元には“モミジの絨毯”が広がります。 / 本堂前 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin1.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1207nison1.jpg",
+     "caption": "参道 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin2.jpg",
-     "caption": "参道 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1207nison2.jpg",
+     "caption": "勅使門前 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin3.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1207nison3.jpg",
+     "caption": "角倉了以像 足元には“モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin4.jpg",
-     "caption": "本堂横の庭園 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin5_kuromonyoko.jpg",
-     "caption": "黒門前 散り始め。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1203nisonin6.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049u2-img/5_1207nison4.jpg",
+     "caption": "本堂前 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -855,47 +779,42 @@
    "source_key": "giouji",
    "name_ja": "祇王寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "一面に“モミジの絨毯”が広がります。 / 庭園全体に見頃です。 / 草庵まわり 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "一面に“モミジの絨毯”が広がります。 / 散りもみじのなかに“ハート”を発見♪ / 庭園全体 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji1.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1207gioji1.jpg",
      "caption": "一面に“モミジの絨毯”が広がります。",
-     "date": "2026-12-03"
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji2.jpg",
-     "caption": "庭園全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1207gioji2.jpg",
+     "caption": "一面に“モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji3.jpg",
-     "caption": "庭園全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1207gioji3.jpg",
+     "caption": "散りもみじのなかに“ハート”を発見♪",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji4.jpg",
-     "caption": "庭園全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1207gioji4.jpg",
+     "caption": "庭園全体 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji5.jpg",
-     "caption": "草庵まわり 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1203gioji6.jpg",
-     "caption": "草庵まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000474k-img/5_1207gioji5.jpg",
+     "caption": "庭園全体 散り始め。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -908,42 +827,37 @@
    "source_key": "arashiyama",
    "name_ja": "嵐山・渡月橋",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "渡月橋 色とりどりの風景が広がります。 / 川沿い 見頃です。 / 船着場 見頃です。 / 亀山公園へ続く石段 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "大堰川沿い 散り始め。 / 船着場 散り始め。 / 亀山公園へ続く石段 散りが進み、終了が近い。 / もう少し楽しめそうなモミジもあります。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1202arashiyama1.jpg",
-     "caption": "渡月橋 色とりどりの風景が広がります。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1206arashiyama4.jpg",
+     "caption": "大堰川沿い 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1202arashiyama2.jpg",
-     "caption": "川沿い 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1206arashiyama2.jpg",
+     "caption": "船着場 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1202arashiyama3.jpg",
-     "caption": "船着場 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1206arashiyama3.jpg",
+     "caption": "亀山公園へ続く石段 散りが進み、終了が近い。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1202arashiyama4.jpg",
-     "caption": "亀山公園へ続く石段 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1202arashiyama5.jpg",
-     "caption": "川沿い 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000049zy-img/5_1206arashiyama1.jpg",
+     "caption": "もう少し楽しめそうなモミジもあります。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -961,11 +875,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "嵯峨野・嵐山",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "舎利殿前 見頃です。 / 参道 散り始めですが、もう少し楽しめそう。 / 参道 散り始め。 / 庫裡前 散り始め。",
    "photos": [
     {
@@ -1004,11 +918,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "山科・醍醐",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "勅使坂 散り始め。 / “モミジの絨毯”が広がります。 / 弁財天堂まわり 散り始め。 / 晩翠園 散り始め。 / 境内全体に散り始めています。",
    "photos": [
     {
@@ -1050,11 +964,11 @@
    "status_original": "終了近し",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "山科・醍醐",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "観音堂前の参道 もう少し楽しめそうなモミジがあります。 / 鐘楼前 見頃です。 / 大師堂横 全体に散り、見頃終了です。 / 観音堂横 全体に散り、見頃終了です。",
    "photos": [
     {
@@ -1088,47 +1002,37 @@
    "source_key": "daigoji",
    "name_ja": "醍醐寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "山科・醍醐",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "金堂横 見頃です。 / 五重塔前 見頃です。 / 仁王門前の参道 見頃です。 / 弁天堂 少し散っていますが、まだ見頃です。 / 弁天池まわり 少し散っていますが、まだ見頃です。 / 日月門 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "弁天池まわり 散りが進んでいます。 / 金堂前 散りが進んでいます。 / 日月門まわり 散り始め。 / 仁王門前の参道 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo1_kondoyoko.jpg",
-     "caption": "金堂横 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1206daigo1.jpg",
+     "caption": "弁天池まわり 散りが進んでいます。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo2_gojyunotoumae.jpg",
-     "caption": "五重塔前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1206daigo2.jpg",
+     "caption": "金堂前 散りが進んでいます。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo3_niomonmaenosando.jpg",
-     "caption": "仁王門前の参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1206daigo3.jpg",
+     "caption": "日月門まわり 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo4.jpg",
-     "caption": "弁天堂 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo5_bentenikemawari.jpg",
-     "caption": "弁天池まわり 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1203daigo6_nichigetumon.jpg",
-     "caption": "日月門 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000622j-img/6_1206daigo4.jpg",
+     "caption": "仁王門前の参道 散り始め。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -1141,42 +1045,37 @@
    "source_key": "kajuji",
    "name_ja": "勧修寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "山科・醍醐",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "観音堂を望む 見頃です。 / 観音堂まわり 見頃です。 / 本堂前 見頃です。 / 境内全体に見頃です。 / 宸殿前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "観音堂を望む 散り始め。 / 観音堂まわり まだ見頃のモミジがあります。 / 本堂前 この辺りはもう少し楽しめそう。 / 宸殿前 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1203kajyuj1.jpg",
-     "caption": "観音堂を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1206kajyuji1.jpg",
+     "caption": "観音堂を望む 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1203kajyuj2.jpg",
-     "caption": "観音堂まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1206kajyuji2.jpg",
+     "caption": "観音堂まわり まだ見頃のモミジがあります。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1203kajyuj3_hondomae.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1206kajyuji3.jpg",
+     "caption": "本堂前 この辺りはもう少し楽しめそう。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1203kajyuj4.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1203kajyuj5_shindenmae.jpg",
-     "caption": "宸殿前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000006209-img/6_1206kajyuji4.jpg",
+     "caption": "宸殿前 全体に散り、見頃終了です。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -1189,42 +1088,37 @@
    "source_key": "zuishinin",
    "name_ja": "隨心院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "山科・醍醐",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂横 見頃です。 / 心字池 見頃です。 / 書院から庭園を望む 見頃です。 / 庫裡前 見頃です。 / 境内全体に見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本堂横 散り始め。 / 心字池 散り始め。 / 庫裡前 散り始め。 / 梅園横 見頃です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1203zuishinin1.jpg",
-     "caption": "本堂横 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1206zui1.jpg",
+     "caption": "本堂横 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1203zuishinin2.jpg",
-     "caption": "心字池 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1206zui2.jpg",
+     "caption": "心字池 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1203zuishinin3.jpg",
-     "caption": "書院から庭園を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1206zui3.jpg",
+     "caption": "庫裡前 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1203zuishinin4.jpg",
-     "caption": "庫裡前 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1203zuishinin5.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000621o-img/6_1206zui4.jpg",
+     "caption": "梅園横 見頃です。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -1237,47 +1131,42 @@
    "source_key": "tofukuji",
    "name_ja": "東福寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三十三間堂・東福寺",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "通天橋から臥雲橋を望む 見頃です。 / 本坊から通天橋を望む 見頃です。 / 通天橋まわり 見頃です。 / 洗玉澗 少し散っていますが、まだ見頃です。 / 通天橋横 ”モミジの絨毯”が広がります。 / 本坊北庭 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "通天橋から臥雲橋を望む 散り始め。 / 通天橋前 散り始め。 / 洗玉澗 散り始め。 / 一面に広がる“モミジの絨毯”が綺麗です。 / 本坊北庭 見頃です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji1.jpg",
-     "caption": "通天橋から臥雲橋を望む 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1205tofukuji1.jpg",
+     "caption": "通天橋から臥雲橋を望む 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji2.jpg",
-     "caption": "本坊から通天橋を望む 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1205tofukuji2.jpg",
+     "caption": "通天橋前 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji3.jpg",
-     "caption": "通天橋まわり 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1205tofukuji3.jpg",
+     "caption": "洗玉澗 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji4.jpg",
-     "caption": "洗玉澗 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1205tofukuji4.jpg",
+     "caption": "一面に広がる“モミジの絨毯”が綺麗です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji5.jpg",
-     "caption": "通天橋横 ”モミジの絨毯”が広がります。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1202tofukuji6.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061w4-img/7_1205tofukuji5.jpg",
      "caption": "本坊北庭 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1290,47 +1179,37 @@
    "source_key": "tofukuji-komyoin",
    "name_ja": "東福寺 光明院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三十三間堂・東福寺",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "波心庭 さらに色濃くなり、見頃です。 / 波心庭 見頃です。 / 吉野窓から波心庭を望む 見頃です。 / 本堂前 見頃です。 / 丸窓から前庭を望む 見頃です。 / 山門前 少し散っていますが、まだ見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "波心庭 散り始め。 / 吉野窓から波心庭を望む 散り始め。 / 前庭 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo1.jpg",
-     "caption": "波心庭 さらに色濃くなり、見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1205komyoin1.jpg",
+     "caption": "波心庭 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo2.jpg",
-     "caption": "波心庭 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1205komyoin2.jpg",
+     "caption": "波心庭 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo3.jpg",
-     "caption": "吉野窓から波心庭を望む 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1205komyoin3.jpg",
+     "caption": "吉野窓から波心庭を望む 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo4.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo5.jpg",
-     "caption": "丸窓から前庭を望む 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1202komyo6.jpg",
-     "caption": "山門前 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061x9-img/7_1205komyoin4.jpg",
+     "caption": "前庭 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1343,47 +1222,37 @@
    "source_key": "sennyuji",
    "name_ja": "泉涌寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三十三間堂・東福寺",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "御座所庭園 見頃です。 / 御座所庭園 少し散っていますが、まだ見頃です。 / 楊貴妃観音堂横 少し散っていますが、まだ見頃です。 / 仏殿横 見頃になってきました。 / 仏殿を望む 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "御座所庭園 散りが進んでいます。 / 御座所庭園 散りが進み、終了が近い。 / 仏殿を望む この辺りは見頃です。 / 仏殿横 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu1.jpg",
-     "caption": "御座所庭園 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1205sennyuji1.jpg",
+     "caption": "御座所庭園 散りが進んでいます。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu2.jpg",
-     "caption": "御座所庭園 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1205sennyuji2.jpg",
+     "caption": "御座所庭園 散りが進み、終了が近い。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu3.jpg",
-     "caption": "御座所庭園 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1205sennyuji3.jpg",
+     "caption": "仏殿を望む この辺りは見頃です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu4.jpg",
-     "caption": "楊貴妃観音堂横 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu5.jpg",
-     "caption": "仏殿横 見頃になってきました。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1202sennyu6.jpg",
-     "caption": "仏殿を望む 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ze-img/7_1205sennyuji4.jpg",
+     "caption": "仏殿横 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1396,42 +1265,35 @@
    "source_key": "imakumanokannonji",
    "name_ja": "今熊野観音寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三十三間堂・東福寺",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "子護大師像まわり 見頃です。 / 大師堂 見頃です。 / 本堂前 少し散り始めています。 / 鳥居橋 見頃です。 / 参道 少し散り始めています。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "鳥居橋 散り始め。 / 本堂前 散りが進んでいます。 / 子護大師像まわり 散りが進んでいます。 / 大師堂前 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1202imakuma1.jpg",
-     "caption": "子護大師像まわり 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1205imakumano1.jpg",
+     "caption": "鳥居橋 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1202imakuma2.jpg",
-     "caption": "大師堂 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1205imakumano2.jpg",
+     "caption": "本堂前 散りが進んでいます。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1202imakuma3.jpg",
-     "caption": "本堂前 少し散り始めています。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1205imakumano3.jpg",
+     "caption": "子護大師像まわり 散りが進んでいます。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1202imakuma4.jpg",
-     "caption": "鳥居橋 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1202imakuma5.jpg",
-     "caption": "参道 少し散り始めています。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061yn-img/7_1205imakumano4.jpg",
+     "caption": "大師堂前 散りが進んでいます。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1444,47 +1306,42 @@
    "source_key": "chishakuin",
    "name_ja": "智積院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三十三間堂・東福寺",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "金堂前 少し散っていますが、まだ見頃です。 / 境内全体に見頃。イチョウも綺麗です♪ / 金堂前の参道 見頃です。 / 鐘楼堂まわり 見頃です。 / 鐘楼堂まわり “モミジの絨毯”が広がります。 / 名勝庭園 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "金堂前の参道 散り始め。 / 明王殿横 見頃です。 / 鐘楼堂まわり 散り始め。 / 鐘楼堂まわり “モミジの絨毯”が広がります。 / 名勝庭園 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya1.jpg",
-     "caption": "金堂前 少し散っていますが、まだ見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1205chisyakuin1.jpg",
+     "caption": "金堂前の参道 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya2.jpg",
-     "caption": "境内全体に見頃。イチョウも綺麗です♪",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1205chisyakuin2.jpg",
+     "caption": "明王殿横 見頃です。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya3.jpg",
-     "caption": "金堂前の参道 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1205chisyakuin3.jpg",
+     "caption": "鐘楼堂まわり 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya4.jpg",
-     "caption": "鐘楼堂まわり 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya5.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1205chisyakuin4.jpg",
      "caption": "鐘楼堂まわり “モミジの絨毯”が広がります。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1202chisya6.jpg",
-     "caption": "名勝庭園 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/jae3u10000002vih-img/7_1205chisyakuin5.jpg",
+     "caption": "名勝庭園 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1497,42 +1354,32 @@
    "source_key": "kurodani-konkaikomyoji",
    "name_ja": "くろ谷 金戒光明寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "山門まわり 見頃です。 / 紫雲の庭 少し散ってきましたが、まだ見頃です。 / 紫雲の庭 見頃です。 / 紫雲の庭 散り始め。 / 紫雲の庭 奥のエリアも見頃になりました。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "山門まわり 散りが進んでいます。 / 極楽橋横 散りが進んでいます。 / 東坂 散りが進み、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1203konkai1.jpg",
-     "caption": "山門まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1207konkai1.jpg",
+     "caption": "山門まわり 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1203konkai2.jpg",
-     "caption": "紫雲の庭 少し散ってきましたが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1207konkai2.jpg",
+     "caption": "極楽橋横 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1203konkai3.jpg",
-     "caption": "紫雲の庭 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1203konkai4.jpg",
-     "caption": "紫雲の庭 散り始め。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1203konkai5.jpg",
-     "caption": "紫雲の庭 奥のエリアも見頃になりました。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046gy-img/8_1207konkai3.jpg",
+     "caption": "東坂 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1545,47 +1392,35 @@
    "source_key": "honenin",
    "name_ja": "法然院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "山門前 見頃です。 / 白砂壇 見頃です。 / 本堂前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "山門前 散り始め。 / 白砂壇 全体に散り、見頃終了です。 / 池まわり 散りが進んでいます。 / 本堂前 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen1.jpg",
-     "caption": "山門前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1207honen1.jpg",
+     "caption": "山門前 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen2.jpg",
-     "caption": "山門前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1207honen2.jpg",
+     "caption": "白砂壇 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen3.jpg",
-     "caption": "白砂壇 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1207honen3.jpg",
+     "caption": "池まわり 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen4.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen5.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1203honen6.jpg",
-     "caption": "山門前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046e4-img/8_1207honen4.jpg",
+     "caption": "本堂前 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1598,42 +1433,42 @@
    "source_key": "shinnyodo",
    "name_ja": "真如堂[真正極楽寺]",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂前 見頃です。 / 三重塔を望む 見頃です。 / 参道 見頃です。 / 本堂裏 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本堂裏 一面に“モミジの絨毯”が広がります。 / 本堂裏 散り始め。 / 総門前 散り始め。 / 本堂横 散りが進み、見頃終了です。 / 三重塔を望む 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1203shinnyo1.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1207shinnyo1.jpg",
+     "caption": "本堂裏 一面に“モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1203shinnyo2.jpg",
-     "caption": "三重塔を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1207shinnyo2.jpg",
+     "caption": "本堂裏 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1203shinnyo3.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1207shinnyo3.jpg",
+     "caption": "総門前 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1203shinnyo4.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1207shinnyo4.jpg",
+     "caption": "本堂横 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1203shinnyo5.jpg",
-     "caption": "本堂裏 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046fj-img/8_1207shinnyo5.jpg",
+     "caption": "三重塔を望む 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1646,47 +1481,42 @@
    "source_key": "eikando",
    "name_ja": "永観堂[禅林寺]",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "多宝塔を望む 見頃です。 / 放生池まわり 見頃です。 / 御影堂前 見頃です。 / やすらぎ観音まわり 見頃です。 / 阿弥陀堂前の参道 見頃です。 / 散り始めたモミジもあります。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "多宝塔を望む 散り始め。 / 参道 散り始め。 / 画仙堂前 散り始め。 / 阿弥陀堂前の参道 散り始め。 / “散りもみじ”も楽しめます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan1.jpg",
-     "caption": "多宝塔を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1207eikando1.jpg",
+     "caption": "多宝塔を望む 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan2.jpg",
-     "caption": "放生池まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1207eikando2.jpg",
+     "caption": "参道 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan3.jpg",
-     "caption": "御影堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1207eikando3.jpg",
+     "caption": "画仙堂前 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan4_yasuragikannon.jpg",
-     "caption": "やすらぎ観音まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1207eikando4.jpg",
+     "caption": "阿弥陀堂前の参道 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan5.jpg",
-     "caption": "阿弥陀堂前の参道 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1203eikan6.jpg",
-     "caption": "散り始めたモミジもあります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046if-img/8_1207eikando5.jpg",
+     "caption": "“散りもみじ”も楽しめます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1699,37 +1529,35 @@
    "source_key": "nanzenji",
    "name_ja": "南禅寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "三門前 少し散り始めていますが、まだ見頃です。 / 三門前 見頃です。 / ”モミジの絨毯”が綺麗です。 / 水路閣横 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "三門前 散りが進んでいます。 / 三門前 ”モミジの絨毯”が綺麗です。 / 庫裏前の参道 散りが進み、見頃終了です。 / 水路閣横 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1203nanzenji1.jpg",
-     "caption": "三門前 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1207nanzenji1.jpg",
+     "caption": "三門前 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1203nanzenji2.jpg",
-     "caption": "三門前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1207nanzenji2.jpg",
+     "caption": "三門前 ”モミジの絨毯”が綺麗です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1203nanzenji3.jpg",
-     "caption": "”モミジの絨毯”が綺麗です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1207nanzenji3.jpg",
+     "caption": "庫裏前の参道 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1203nanzenji4.jpg",
-     "caption": "水路閣横 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046jw-img/8_1207nanzenji4.jpg",
+     "caption": "水路閣横 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1742,40 +1570,35 @@
    "source_key": "nanzenji-tenjuan",
    "name_ja": "南禅寺 天授庵",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "終了近し",
+   "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "方丈東庭 全体に散りが進み、終了が近い。 / 方丈東庭 全体に散ってきました。 / 方丈東庭 もう少し楽しめそうなモミジもあります。 / 書院裏 全体に散ってきました。 / 書院南庭 全体に散りが進み、終了が近い。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "方丈東庭 全体に散り、見頃終了です。 / 書院裏 全体に散り、見頃終了です。 / 書院南庭 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1203tenjyu1.jpg",
-     "caption": "方丈東庭 全体に散りが進み、終了が近い。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1207tenjyuan1.jpg",
+     "caption": "方丈東庭 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1203tenjyu2.jpg",
-     "caption": "方丈東庭 全体に散ってきました。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1207tenjyuan2.jpg",
+     "caption": "方丈東庭 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1203tenjyu3.jpg",
-     "caption": "方丈東庭 もう少し楽しめそうなモミジもあります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1207tenjyuan3.jpg",
+     "caption": "書院裏 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1203tenjyu4.jpg",
-     "caption": "書院裏 全体に散ってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1203tenjyu5.jpg",
-     "caption": "書院南庭 全体に散りが進み、終了が近い。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046ld-img/8_1207tenjyuan4.jpg",
+     "caption": "書院南庭 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1788,42 +1611,35 @@
    "source_key": "tetsugakunomichi",
    "name_ja": "哲学の道",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "疏水沿い 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "疏水沿い 散りが進んでいます。 / 疏水沿い この辺りはもう少し楽しめそう。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1203tetsu1.jpg",
-     "caption": "疏水沿い 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1207tetsugaku1.jpg",
+     "caption": "疏水沿い 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1203tetsu2.jpg",
-     "caption": "疏水沿い 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1207tetsugaku2.jpg",
+     "caption": "疏水沿い 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1203tetsu3.jpg",
-     "caption": "疏水沿い 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1207tetsugaku3.jpg",
+     "caption": "疏水沿い 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1203tetsu4.jpg",
-     "caption": "疏水沿い 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1203tetsu5.jpg",
-     "caption": "疏水沿い 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004241-img/8_1207tetsugaku4.jpg",
+     "caption": "疏水沿い この辺りはもう少し楽しめそう。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1836,37 +1652,30 @@
    "source_key": "murinan",
    "name_ja": "無鄰菴",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "見頃終了",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "哲学の道・岡崎",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "庭園全体に散りが進んでいます。 / この辺りはもう少し楽しめそう。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "庭園全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1203murinan1.jpg",
-     "caption": "庭園全体に散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1207muri1.jpg",
+     "caption": "庭園全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1203murinan2.jpg",
-     "caption": "庭園全体に散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1207muri2.jpg",
+     "caption": "庭園全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1203murinan3.jpg",
-     "caption": "この辺りはもう少し楽しめそう。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1203murinan4.jpg",
-     "caption": "庭園全体に散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000046o9-img/8_1207muri3.jpg",
+     "caption": "庭園全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1879,42 +1688,37 @@
    "source_key": "kyotogyoen",
    "name_ja": "京都御苑",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "下鴨神社・京都御苑",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "母と子の森 見頃です。 / 苑内全体に見頃です。 / 京都仙洞御所西側 見頃です。 / イチョウも見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "苑内全体には散り始めですが、見頃の木もあります。 / 母と子の森 見頃です。 / 京都仙洞御所西側 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1202gyoen1.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1205gyoen1.jpg",
+     "caption": "苑内全体には散り始めですが、見頃の木もあります。",
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1205gyoen2.jpg",
      "caption": "母と子の森 見頃です。",
-     "date": "2026-12-02"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1202gyoen2.jpg",
-     "caption": "苑内全体に見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1205gyoen3.jpg",
+     "caption": "京都仙洞御所西側 散り始め。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1202gyoen3.jpg",
-     "caption": "苑内全体に見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1202gyoen4.jpg",
-     "caption": "京都仙洞御所西側 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1202gyoen5.jpg",
-     "caption": "イチョウも見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e0000004213-img/9_1205gyoen4.jpg",
+     "caption": "苑内全体には散り始めですが、見頃の木もあります。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -1932,42 +1736,37 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "下鴨神社・京都御苑",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "森全体が見頃になってきました。 / 南口鳥居付近 見頃です。 / 河合神社付近 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "河合神社付近 見頃です。 / 色とりどりの木々が楽しめます。 / 南口鳥居付近 少し散っていますが、まだ見頃です。 / 散り始めのエリアもあります。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu1.jpg",
-     "caption": "森全体が見頃になってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu2.jpg",
-     "caption": "森全体が見頃になってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu3.jpg",
-     "caption": "南口鳥居付近 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu4.jpg",
-     "caption": "南口鳥居付近 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu5.jpg",
-     "caption": "森全体が見頃になってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1203tadasu6.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1207tadasu1.jpg",
      "caption": "河合神社付近 見頃です。",
-     "date": "2026-12-03"
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1207tadasu2.jpg",
+     "caption": "河合神社付近 見頃です。",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1207tadasu3.jpg",
+     "caption": "色とりどりの木々が楽しめます。",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1207tadasu4.jpg",
+     "caption": "南口鳥居付近 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-07"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041vd-img/9_1207tadasu5.jpg",
+     "caption": "散り始めのエリアもあります。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -1980,42 +1779,35 @@
    "source_key": "rozanji",
    "name_ja": "廬山寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "下鴨神社・京都御苑",
-   "observed_at": "2026-12-02",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "源氏の庭 散り始め。 / 本堂横 見頃です。 / 鐘楼付近 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "源氏の庭 散りが進み、終了が近い。 / 本堂横 この辺りはもう少し楽しめそう。 / 薬医門前 この辺りはもう少し楽しめそう。 / 鐘楼横 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1202rozanji1.jpg",
-     "caption": "源氏の庭 散り始め。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1205rozanji1.jpg",
+     "caption": "源氏の庭 散りが進み、終了が近い。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1202rozanji2.jpg",
-     "caption": "源氏の庭 散り始め。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1205rozanji2.jpg",
+     "caption": "本堂横 この辺りはもう少し楽しめそう。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1202rozanji3.jpg",
-     "caption": "本堂横 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1205rozanji3.jpg",
+     "caption": "薬医門前 この辺りはもう少し楽しめそう。",
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1202rozanji4.jpg",
-     "caption": "鐘楼付近 見頃です。",
-     "date": "2026-12-02"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1202rozanji5.jpg",
-     "caption": "鐘楼付近 見頃です。",
-     "date": "2026-12-02"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041zm-img/9_1205rozanji4.jpg",
+     "caption": "鐘楼横 散りが進んでいます。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -2033,37 +1825,37 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "下鴨神社・京都御苑",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-05",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "四海唄導の庭 見頃です。 / 本堂裏の勅使門 見頃です。 / 本堂前の参道 見頃です。 / 本堂横 見頃になってきました。 / 境内全体に見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本堂横 見頃です。 / 四海唄導の庭 見頃です。 / 境内全体に見頃です。 / 本堂裏の勅使門 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1203myoken1.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1205myokenji1.jpg",
+     "caption": "本堂横 見頃です。",
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1205myokenji2.jpg",
+     "caption": "本堂横 見頃です。",
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1205myokenji3.jpg",
      "caption": "四海唄導の庭 見頃です。",
-     "date": "2026-12-03"
+     "date": "2026-12-05"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1203myoken2.jpg",
-     "caption": "本堂裏の勅使門 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1203myoken3.jpg",
-     "caption": "本堂前の参道 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1203myoken4.jpg",
-     "caption": "本堂横 見頃になってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1203myoken5.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1205myokenji4.jpg",
      "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
+     "date": "2026-12-05"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041y7-img/9_1205myokenji5.jpg",
+     "caption": "本堂裏の勅使門 散り始め。",
+     "date": "2026-12-05"
     }
    ],
    "extra": {
@@ -2081,11 +1873,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "石庭 少し散り始めていますが、まだ見頃です。 / 石庭 見頃です。 / 庫裡前の参道 散り始め。 / 鏡容池まわり 散り始め。 / “散りもみじ”が綺麗です。",
    "photos": [
     {
@@ -2129,11 +1921,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "五重塔まわり 散り始め。 / 五重塔まわり まだ見頃のモミジもあります。 / 金堂前の参道 散り始め。 / 金堂横 散り始め。 / 御所庭園 散りが進んでいます。",
    "photos": [
     {
@@ -2177,11 +1969,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "庭園全体に散り始めています。 / 心字池まわり 散りが進んでいます。 / 方丈前庭 散り始め。 / 門前 散り始め。",
    "photos": [
     {
@@ -2220,11 +2012,11 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "余香苑 見頃です。 / 四阿まわり 見頃です。 / 山門横 見頃です。 / 方丈の参道 散りが進んでいます。",
    "photos": [
     {
@@ -2263,11 +2055,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "露地庭園 “モミジの絨毯”が広がります。 / 露地庭園 散り始め。 / 方丈から庭園の眺め 散り始め。",
    "photos": [
     {
@@ -2306,11 +2098,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "金閣寺・龍安寺・仁和寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "庭園全体 散り始め。 / もう少し楽しめそうなモミジもあります。 / “モミジの絨毯”が広がります。",
    "photos": [
     {
@@ -2344,47 +2136,37 @@
    "source_key": "rurikoin",
    "name_ja": "瑠璃光院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "書院2階からの瑠璃の庭 見頃です。 / 瑠璃の庭 見頃です。 / 臥龍の庭 少し散り始めていますが、まだ見頃です。 / 境内全体に見頃です。 / 山露地の庭 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "書院2階からの瑠璃の庭 散り始め。 / 瑠璃の庭 散り始め。 / 山露地の庭 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri1.jpg",
-     "caption": "書院2階からの瑠璃の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1207ruri1.jpg",
+     "caption": "書院2階からの瑠璃の庭 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri2.jpg",
-     "caption": "瑠璃の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1207ruri2.jpg",
+     "caption": "書院2階からの瑠璃の庭 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri3_rurinoniwa.jpg",
-     "caption": "瑠璃の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1207ruri3.jpg",
+     "caption": "瑠璃の庭 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri4_garyononiwa.jpg",
-     "caption": "臥龍の庭 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri5.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1203ruri6.jpg",
-     "caption": "山露地の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041jx-img/11_1207ruri4.jpg",
+     "caption": "山露地の庭 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2397,42 +2179,35 @@
    "source_key": "manshuin",
    "name_ja": "曼殊院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "書院前の庭園 散り始めていますが、まだ見頃です。 / 書院前の庭園 散り始め。 / 勅使門前の参道 散り始め。 / 勅使門前 散り始め。 / 参道 散り始めていますが、まだ見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "書院前の庭園 散りが進み、終了が近い。 / 勅使門前 散りが進み、終了が近い。 / 参道 散りが進み、終了が近い。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1203mansyuin1.jpg",
-     "caption": "書院前の庭園 散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1207mansyu1.jpg",
+     "caption": "書院前の庭園 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1203mansyuin2.jpg",
-     "caption": "書院前の庭園 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1207mansyu2.jpg",
+     "caption": "書院前の庭園 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1203mansyuin3.jpg",
-     "caption": "勅使門前の参道 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1207mansyu3.jpg",
+     "caption": "勅使門前 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1203mansyuin4.jpg",
-     "caption": "勅使門前 散り始め。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1203mansyuin5.jpg",
-     "caption": "参道 散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041oa-img/11_1207mansyu4.jpg",
+     "caption": "参道 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2445,42 +2220,35 @@
    "source_key": "shisendo",
    "name_ja": "詩仙堂丈山寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "書院前の庭園 少し散り始めていますが見頃です。 / 書院前の庭園 見頃です。 / 庭園の奥の方は散りが進んでいます。 / “モミジの絨毯”も楽しめます。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "書院前の庭園 散りが進み、終了が近い。 / 書院前の庭園 散りが進んでいます。 / 庭園全体に散りが進んでいます。 / 庭園の奥では“散りもみじ”が楽しめます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/1203shisendo1.jpg",
-     "caption": "書院前の庭園 少し散り始めていますが見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/11_1207shisen1.jpg",
+     "caption": "書院前の庭園 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/1203shisendo2.jpg",
-     "caption": "書院前の庭園 少し散り始めていますが見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/11_1207shisen2.jpg",
+     "caption": "書院前の庭園 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/1203shisendo3.jpg",
-     "caption": "書院前の庭園 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/11_1207shisen3.jpg",
+     "caption": "庭園全体に散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/1203shisendo4.jpg",
-     "caption": "庭園の奥の方は散りが進んでいます。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/1203shisendo5.jpg",
-     "caption": "“モミジの絨毯”も楽しめます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041r4-img/11_1207shisen4.jpg",
+     "caption": "庭園の奥では“散りもみじ”が楽しめます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2498,42 +2266,42 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "十牛之庭 散り始め。 / 一面に“モミジの絨毯”が広がります。 / 瑞雲閣前 散り始め。 / 紅葉と竹林のコントラストが綺麗です。 / 奔龍庭付近 少し散り始めていますが、まだ見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "十牛之庭 散りが進んでいます。 / 瑞雲閣前 “モミジの絨毯”が広がります。 / ふかふかの紅葉にお地蔵さんもにっこり♪ / 十牛之庭 “モミジの絨毯”が広がります。 / 奔龍庭付近 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji1.jpg",
-     "caption": "十牛之庭 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji1.jpg",
+     "caption": "十牛之庭 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji2.jpg",
-     "caption": "一面に“モミジの絨毯”が広がります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji2.jpg",
+     "caption": "瑞雲閣前 “モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji3.jpg",
-     "caption": "十牛之庭 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji3.jpg",
+     "caption": "十牛之庭 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji4.jpg",
-     "caption": "瑞雲閣前 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji4.jpg",
+     "caption": "ふかふかの紅葉にお地蔵さんもにっこり♪",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji5.jpg",
-     "caption": "紅葉と竹林のコントラストが綺麗です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji5.jpg",
+     "caption": "十牛之庭 “モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1203enkoji6.jpg",
-     "caption": "奔龍庭付近 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041pp-img/11_1207enkoji6.jpg",
+     "caption": "奔龍庭付近 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2546,42 +2314,35 @@
    "source_key": "rengeji",
    "name_ja": "蓮華寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "書院前の庭園 少し散り始めていますが、まだ見頃です。 / 本堂前 “モミジの絨毯”が綺麗です♪ / 参道にも“モミジの絨毯”が広がります。 / 参道 散り始め。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "書院前の庭園 散りが進み、終了が近い。 / 本堂前 “モミジの絨毯”が綺麗です♪ / 参道にも“モミジの絨毯”が広がります。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1203renge1.jpg",
-     "caption": "書院前の庭園 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1207renge1.jpg",
+     "caption": "書院前の庭園 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1203renge2.jpg",
-     "caption": "書院前の庭園 少し散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1207renge2.jpg",
+     "caption": "書院前の庭園 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1203renge3.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1207renge3.jpg",
      "caption": "本堂前 “モミジの絨毯”が綺麗です♪",
-     "date": "2026-12-03"
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1203renge4.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1207renge4.jpg",
      "caption": "参道にも“モミジの絨毯”が広がります。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041ik-img/11_1203renge5.jpg",
-     "caption": "参道 散り始め。",
-     "date": "2026-12-03"
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2599,11 +2360,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
    "observed_at": "2026-12-04",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "石庭 散りが進んでいます。 / 表門付近 散りが進んでいます。 / 「床もみじ」のモミジ 見頃です。 / 「床もみじ」 見頃です。※特別な許可を得て撮影しています。",
    "photos": [
     {
@@ -2637,42 +2398,35 @@
    "source_key": "sekizanzenin",
    "name_ja": "赤山禅院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "福禄寿堂まわり 散り始めですが、もう少し楽しめそう。 / 本殿前 まだ見頃のモミジがあります。 / 寺務所前 まだ見頃のモミジがあります。 / 参道 全体に散ってきました。 / 弁財天堂 散りが進み、見頃終了です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本殿前 散りが進んでいます。 / 福禄寿堂まわり 散りが進んでいます。 / 寺務所前 散りが進んでいます。 / 参道 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1203sekizan1.jpg",
-     "caption": "福禄寿堂まわり 散り始めですが、もう少し楽しめそう。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1207sekizan1.jpg",
+     "caption": "本殿前 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1203sekizan2.jpg",
-     "caption": "本殿前 まだ見頃のモミジがあります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1207sekizan2.jpg",
+     "caption": "福禄寿堂まわり 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1203sekizan3.jpg",
-     "caption": "寺務所前 まだ見頃のモミジがあります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1207sekizan3.jpg",
+     "caption": "寺務所前 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1203sekizan4.jpg",
-     "caption": "参道 全体に散ってきました。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1203sekizan5.jpg",
-     "caption": "弁財天堂 散りが進み、見頃終了です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041le-img/11_1207sekizan4.jpg",
+     "caption": "参道 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2685,42 +2439,37 @@
    "source_key": "saginomorijinja",
    "name_ja": "鷺森神社",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "参道 見頃です。 / 本殿横 見頃です。 / 西鳥居 見頃です。 / 北鳥居 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "参道 散りが進んでいます。 / 西鳥居 散り始め。 / 北鳥居 散りが進み、終了が近い。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/1203sagi1.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/11_1207sagi1.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/1203sagi2.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/11_1207sagi2.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/1203sagi3.jpg",
-     "caption": "本殿横 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/11_1207sagi3.jpg",
+     "caption": "西鳥居 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/1203sagi4.jpg",
-     "caption": "西鳥居 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/1203sagi5.jpg",
-     "caption": "北鳥居 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041mv-img/11_1207sagi4.jpg",
+     "caption": "北鳥居 散りが進み、終了が近い。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2738,37 +2487,32 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "宝ヶ池・一乗寺",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "枯山水庭園 モミジが散り、真紅の絨毯が広がります。 / 枯山水庭園 散り始め。 / 芭蕉庵から庭園を望む 散り始めていますが、まだ見頃です。 / 見頃が続くモミジもあります。 / 芭蕉庵前 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "枯山水庭園 もう少し楽しめそうなモミジがあります。 / 芭蕉庵前 散りが進んでいます。 / 枯山水庭園 “モミジの絨毯”が広がります。 / 山門横にも“モミジの絨毯”が広がります。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/1203konpukuji1.jpg",
-     "caption": "枯山水庭園 モミジが散り、真紅の絨毯が広がります。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/11_1207konpukuji1.jpg",
+     "caption": "枯山水庭園 もう少し楽しめそうなモミジがあります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/1203konpukuji2.jpg",
-     "caption": "枯山水庭園 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/11_1207konpukuji2.jpg",
+     "caption": "芭蕉庵前 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/1203konpukuji3.jpg",
-     "caption": "芭蕉庵から庭園を望む 散り始めていますが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/11_1207konpukuji3.jpg",
+     "caption": "枯山水庭園 “モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/1203kon5.jpg",
-     "caption": "見頃が続くモミジもあります。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/1203konpukuji4.jpg",
-     "caption": "芭蕉庵前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041sj-img/11_1207konpukuji4.jpg",
+     "caption": "山門横にも“モミジの絨毯”が広がります。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2786,11 +2530,11 @@
    "stage_lo": 4,
    "stage_hi": 4,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "伏見・宇治",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "鳳凰堂前 見頃です。 / 鳳凰堂付近 少し散り始めています。 / 鐘楼横の階段 散り始め。 / 鳳翔館付近 見頃です。 / 阿字池まわり 散り始めですが、まだ楽しめそう。",
    "photos": [
     {
@@ -2829,42 +2573,37 @@
    "source_key": "koushouji",
    "name_ja": "興聖寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "伏見・宇治",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "琴坂 見頃です。 / 山門前 見頃です。 / 琴坂 モミジのグラデーションが綺麗です。 / 石門横 見頃です。 / 茶筅塚 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "琴坂 少し散っていますが、まだ見頃です。 / 茶筅塚 見頃です。 / 石門横 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1203kosyoji1.jpg",
-     "caption": "琴坂 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1206kosyoji1.jpg",
+     "caption": "琴坂 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1203kosyoji2.jpg",
-     "caption": "山門前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1206kosyoji2.jpg",
+     "caption": "琴坂 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1203kosyoji3.jpg",
-     "caption": "琴坂 モミジのグラデーションが綺麗です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1203kosyoji4.jpg",
-     "caption": "石門横 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1203kosyoji5.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1206kosyoji3.jpg",
      "caption": "茶筅塚 見頃です。",
-     "date": "2026-12-03"
+     "date": "2026-12-06"
+    },
+    {
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000624j-img/12_1206kosyoji4.jpg",
+     "caption": "石門横 散り始め。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -2880,11 +2619,11 @@
    "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "表参道 散りが進み、見頃終了です。 / 龍船閣 散りが進み、見頃終了です。 / 本殿裏 散りが進んでいます。",
    "photos": [
     {
@@ -2918,47 +2657,35 @@
    "source_key": "sanzenin",
    "name_ja": "三千院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "見頃終了",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "往生極楽院まわり 散り始め。 / 宸殿前 一面に“モミジの絨毯”が広がります。 / 散りもみじの中に“ハート”を発見♪ / 弁天池 散り始め。 / もう少し楽しめそうなモミジもあります。 / 聚碧園 散りが進んでいます。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "往生極楽院まわり 少しモミジが残っています。 / 宸殿前 一面に“モミジの絨毯”が広がります。 / 往生極楽院まわり 全体に散り、見頃終了です。 / 聚碧園 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen1.jpg",
-     "caption": "往生極楽院まわり 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1207sanzen1.jpg",
+     "caption": "往生極楽院まわり 少しモミジが残っています。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen2.jpg",
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1207sanzen2.jpg",
      "caption": "宸殿前 一面に“モミジの絨毯”が広がります。",
-     "date": "2026-12-03"
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen3.jpg",
-     "caption": "散りもみじの中に“ハート”を発見♪",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1207sanzen3.jpg",
+     "caption": "往生極楽院まわり 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen4.jpg",
-     "caption": "弁天池 散り始め。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen5.jpg",
-     "caption": "もう少し楽しめそうなモミジもあります。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1203sanzen6.jpg",
-     "caption": "聚碧園 散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041fq-img/13_1207sanzen4.jpg",
+     "caption": "聚碧園 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -2971,37 +2698,30 @@
    "source_key": "jakkoin",
    "name_ja": "寂光院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "散りはじめ",
-   "status": "PAST_PEAK",
-   "stage_lo": 5,
-   "stage_hi": 5,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂横の庭園 少し散ってきましたが、まだ見頃です。 / 本堂前 ”モミジの絨毯”が綺麗です。 / 山門前 少し散ってきましたが、まだ見頃です。 / 境内全体 少し散り始めています。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本堂横の庭園 散りが進んでいます。 / 山門前 全体に散り、見頃終了です。 / 少しモミジが残るエリアもあります。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1203jyakkoin1.jpg",
-     "caption": "本堂横の庭園 少し散ってきましたが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1207jyakkoin1.jpg",
+     "caption": "本堂横の庭園 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1203jyakkoin2.jpg",
-     "caption": "本堂前 ”モミジの絨毯”が綺麗です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1207jyakkoin2.jpg",
+     "caption": "山門前 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1203jyakkoin3.jpg",
-     "caption": "山門前 少し散ってきましたが、まだ見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1203jyakkoin4.jpg",
-     "caption": "境内全体 少し散り始めています。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041a6-img/13_1207jyakkoin3.jpg",
+     "caption": "少しモミジが残るエリアもあります。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3014,35 +2734,35 @@
    "source_key": "housenin",
    "name_ja": "宝泉院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "終了近し",
+   "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "額縁庭園 全体に散りが進んでいます。 / 鶴亀の庭 散り始め。 / 宝楽園 散りが進み、終了が近い。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "額縁庭園 散りが進み、見頃終了です。 / 鶴亀の庭 散りが進み、見頃終了です。 / 宝楽園 散りが進み、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1203hosenin1.jpg",
-     "caption": "額縁庭園 全体に散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1207hosen1.jpg",
+     "caption": "額縁庭園 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1203hosenin2.jpg",
-     "caption": "額縁庭園 全体に散りが進んでいます。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1207hosen2.jpg",
+     "caption": "額縁庭園 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1203hosenin3.jpg",
-     "caption": "鶴亀の庭 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1207hosen3.jpg",
+     "caption": "鶴亀の庭 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1203hosenin4.jpg",
-     "caption": "宝楽園 散りが進み、終了が近い。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041bl-img/13_1207hosen4.jpg",
+     "caption": "宝楽園 散りが進み、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3058,11 +2778,11 @@
    "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "契心園 散りが進み、見頃終了です。 / 庭園全体に散りが進み、見頃終了です。",
    "photos": [
     {
@@ -3091,30 +2811,30 @@
    "source_key": "shourinin",
    "name_ja": "勝林院",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "終了近し",
+   "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂前 散りが進み、終了が近い。 / 境内全体に散り始めています。 / 鐘楼まわり 散り始め。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "本堂前 見頃終了です。 / 鐘楼まわり 見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1203syorinin1.jpg",
-     "caption": "本堂前 散りが進み、終了が近い。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1207syorin1.jpg",
+     "caption": "本堂前 見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1203syorinin2.jpg",
-     "caption": "境内全体に散り始めています。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1207syorin2.jpg",
+     "caption": "鐘楼まわり 見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1203syorinin3.jpg",
-     "caption": "鐘楼まわり 散り始め。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000041d0-img/13_1207syorin3.jpg",
+     "caption": "鐘楼まわり 見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3132,11 +2852,11 @@
    "stage_lo": 5,
    "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原・鞍馬・貴船",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "彩雲亭まわり 見頃です。 / 鶯亭まわり 見頃です。 / 庭園全体 少し散り始めています。 / ”モミジの絨毯”が綺麗です。 / 彩雲亭まわり 散り始めたモミジもあります。",
    "photos": [
     {
@@ -3180,42 +2900,35 @@
    "source_key": "komyoji",
    "name_ja": "光明寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "薬医門まわり 見頃です。 / もみじ参道 見頃です。 / 御影堂横 見頃です。 / 鐘楼まわり 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "もみじ参道 散りが進んでいます。 / 鐘楼まわり 見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1203komyoji1.jpg",
-     "caption": "薬医門まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1207komyoji1.jpg",
+     "caption": "もみじ参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1203komyoji2.jpg",
-     "caption": "もみじ参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1207komyoji2.jpg",
+     "caption": "もみじ参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1203komyoji3.jpg",
-     "caption": "薬医門まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1207komyoji3.jpg",
+     "caption": "もみじ参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1203komyoji4.jpg",
-     "caption": "御影堂横 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1203komyoji5.jpg",
-     "caption": "鐘楼まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061h9-img/14_1207komyoji4.jpg",
+     "caption": "鐘楼まわり 見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3228,47 +2941,35 @@
    "source_key": "yoshiminedera",
    "name_ja": "善峯寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "多宝塔横 見頃です。 / 境内全体に見頃です。 / 薬師堂裏の蓮華寿院旧跡庭 少し散ってきましたが、まだ見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "釈迦堂前 散り始め。 / 出世稲荷社前 全体に散り、見頃終了です。 / 境内全体に散りが進んでいます。 / 山門まわり 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine1.jpg",
-     "caption": "多宝塔横 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1207yoshimine1.jpg",
+     "caption": "釈迦堂前 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine2.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1207yoshimine2.jpg",
+     "caption": "出世稲荷社前 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine3.jpg",
-     "caption": "薬師堂裏の蓮華寿院旧跡庭 少し散ってきましたが、まだ見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1207yoshimine3.jpg",
+     "caption": "境内全体に散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine4.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine5.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1203yoshimine6.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ev-img/14_1207yoshimine4.jpg",
+     "caption": "山門まわり 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3281,42 +2982,35 @@
    "source_key": "jurinji",
    "name_ja": "十輪寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "裏山から本堂を望む 見頃です。 / 鐘楼周辺 見頃です。 / 本堂前 見頃です。 / 参道 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "参道 散りが進んでいます。 / 裏山から本堂を望む 見頃終了です。 / 裏山 少しモミジが残っています。 / 鐘楼周辺 全体に散り、終了が近い。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1203jyurinji1.jpg",
-     "caption": "裏山から本堂を望む 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1207jyurinji1.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1203jyurinji2.jpg",
-     "caption": "鐘楼周辺 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1207jyurinji2.jpg",
+     "caption": "裏山から本堂を望む 見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1203jyurinji3.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1207jyurinji3.jpg",
+     "caption": "裏山 少しモミジが残っています。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1203jyurinji4.jpg",
-     "caption": "本堂前 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1203jyurinji5.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061g0-img/14_1207jyurinji4.jpg",
+     "caption": "鐘楼周辺 全体に散り、終了が近い。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3329,42 +3023,37 @@
    "source_key": "otokunidera",
    "name_ja": "乙訓寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "参道 見頃です。 / 山門 見頃です。 / 本堂 見頃です。 / 聖観世音菩薩まわり 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "参道 散りが進んでいます。 / 本堂横 散りが進んでいます。 / 聖観世音菩薩まわり 散りが進んでいます。 / 境内全体に散ってきました。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1203otokuni1.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1207otokuni1.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1203otokuni2.jpg",
-     "caption": "山門 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1207otokuni2.jpg",
+     "caption": "本堂横 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1203otokuni3.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1207otokuni3.jpg",
+     "caption": "聖観世音菩薩まわり 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1203otokuni4.jpg",
-     "caption": "本堂 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1203otokuni5.jpg",
-     "caption": "聖観世音菩薩まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061j9-img/14_1207otokuni4.jpg",
+     "caption": "境内全体に散ってきました。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3377,42 +3066,37 @@
    "source_key": "nagaokatenmangu",
    "name_ja": "長岡天満宮",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "錦景苑 見頃です。 / 八条が池まわり 見頃です。 / 参道 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "錦景苑 散り始めですが、もう少し楽しめそうなモミジもあります。 / 錦景苑 散りが進んでいます。 / 参道 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1203nagaoka1.jpg",
-     "caption": "錦景苑 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1207nagaoka1.jpg",
+     "caption": "錦景苑 散り始めですが、もう少し楽しめそうなモミジもあります。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1203nagaoka2.jpg",
-     "caption": "錦景苑 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1207nagaoka2.jpg",
+     "caption": "錦景苑 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1203nagaoka3.jpg",
-     "caption": "八条が池まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1207nagaoka3.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1203nagaoka4.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1203nagaoka5.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061ie-img/14_1207nagaoka4.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3425,42 +3109,35 @@
    "source_key": "youkokuji",
    "name_ja": "柳谷観音 楊谷寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "終了近し",
+   "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "大原野・長岡京",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-07",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "本堂まわり 見頃です。 / 境内全体に見頃です。 / 浄土苑 見頃です。 / 本堂裏 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "浄土苑 全体に散り、見頃終了です。 / 参道 散りが進んでいます。 / 護摩堂裏 散り始め。 / 弁天堂 全体に散り、見頃終了です。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1203yokokuji1.jpg",
-     "caption": "本堂まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1207yokokuji1.jpg",
+     "caption": "浄土苑 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1203yokokuji2.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1207yokokuji2.jpg",
+     "caption": "参道 散りが進んでいます。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1203yokokuji3.jpg",
-     "caption": "浄土苑 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1207yokokuji3.jpg",
+     "caption": "護摩堂裏 散り始め。",
+     "date": "2026-12-07"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1203yokokuji4.jpg",
-     "caption": "境内全体に見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1203yokokuji5.jpg",
-     "caption": "本堂裏 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/pknb6o000000426w-img/14_1207yokokuji4.jpg",
+     "caption": "弁天堂 全体に散り、見頃終了です。",
+     "date": "2026-12-07"
     }
    ],
    "extra": {
@@ -3476,11 +3153,11 @@
    "status_original": "終了近し",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三尾・京北",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "まだ楽しめそうなモミジがあります。 / 金堂前 散りが進んでいます。 / 明王堂前 散りが進んでいます。 / 境内全体に散りが進んでいます。",
    "photos": [
     {
@@ -3517,11 +3194,11 @@
    "status_original": "見頃終了",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三尾・京北",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "本堂前 一部でもう少し楽しめそうなモミジがあります。 / 本堂横の庭園 散りが進み、見頃終了です。 / 本堂前 散りが進み、見頃終了です。 / 指月橋 見頃終了です。",
    "photos": [
     {
@@ -3558,11 +3235,11 @@
    "status_original": "終了近し",
    "status": "UNKNOWN",
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "三尾・京北",
    "observed_at": "2026-12-03",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
+   "published_at": "2026-12-07T20:00:46+09:00",
    "comment": "石水院 散りが進み、終了が近い。 / 石水院 この辺りはもう少し楽しめそう。 / 裏参道 散り始め。",
    "photos": [
     {
@@ -3596,47 +3273,37 @@
    "source_key": "ikkyuji",
    "name_ja": "酬恩庵 一休寺",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "京田辺・木津川",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "総門 見頃です。 / 参道 見頃です。 / 本堂前 散り始め。 / 一休禅師像 見頃です。 / 開山堂まわり 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "参道 この辺りはもう少し楽しめそう。 / 開山堂まわり 散り始め。 / 本堂前 散りが進んでいます。 / 一休禅師像 散り始め。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji1_somon.jpg",
-     "caption": "総門 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1206ikkyuji1.jpg",
+     "caption": "参道 この辺りはもう少し楽しめそう。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji2_sando.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1206ikkyuji2.jpg",
+     "caption": "開山堂まわり 散り始め。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji3_sando.jpg",
-     "caption": "参道 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1206ikkyuji3.jpg",
+     "caption": "本堂前 散りが進んでいます。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji4_hondomae.jpg",
-     "caption": "本堂前 散り始め。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji5.jpg",
-     "caption": "一休禅師像 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1203ikyyuji6_kaizando.jpg",
-     "caption": "開山堂まわり 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e000000625j-img/16_1206ikkyuji4.jpg",
+     "caption": "一休禅師像 散り始め。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
@@ -3649,42 +3316,37 @@
    "source_key": "jonangu",
    "name_ja": "城南宮",
    "url": "https://souda-kyoto.jp/guide/season/koyo/index.html",
-   "status_original": "見頃",
-   "status": "PEAK",
-   "stage_lo": 4,
-   "stage_hi": 4,
+   "status_original": "散りはじめ",
+   "status": "PAST_PEAK",
+   "stage_lo": 5,
+   "stage_hi": 5,
    "data_type": "photo",
-   "fetched_at": "2026-12-07T12:31:12+09:00",
+   "fetched_at": "2026-12-08T00:21:55+09:00",
    "area": "その他",
-   "observed_at": "2026-12-03",
+   "observed_at": "2026-12-06",
    "observed_basis": "дата съёмки в подписи к фото",
-   "published_at": "2026-12-04T18:34:38+09:00",
-   "comment": "平安の庭 見頃です。 / 室町の庭 見頃です。",
+   "published_at": "2026-12-07T20:00:46+09:00",
+   "comment": "平安の庭 少し散っていますが、まだ見頃です。 / 室町の庭 散りが進んでいます。",
    "photos": [
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1203jyonan1_heian.jpg",
-     "caption": "平安の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1206jyonan1.jpg",
+     "caption": "平安の庭 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1203jyonan2_heian.jpg",
-     "caption": "平安の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1206jyonan2.jpg",
+     "caption": "平安の庭 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1203jyonan3_heian.jpg",
-     "caption": "平安の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1206jyonan3.jpg",
+     "caption": "平安の庭 少し散っていますが、まだ見頃です。",
+     "date": "2026-12-06"
     },
     {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1203jyonan4_heian.jpg",
-     "caption": "平安の庭 見頃です。",
-     "date": "2026-12-03"
-    },
-    {
-     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1203jyonan5_muromachi.jpg",
-     "caption": "室町の庭 見頃です。",
-     "date": "2026-12-03"
+     "url": "https://souda-kyoto.jp/guide/season/koyo/ea410e00000061v4-img/17_1206jyonan4.jpg",
+     "caption": "室町の庭 散りが進んでいます。",
+     "date": "2026-12-06"
     }
    ],
    "extra": {
