@@ -1,97 +1,97 @@
 {
- "generated_at": "2026-12-21T02:24:57+09:00",
+ "generated_at": "2026-12-21T08:34:42+09:00",
  "requests": [
   {
    "url": "https://souda-kyoto.jp/guide/season/koyo/modal.json",
-   "status": 200,
-   "ms": 485
+   "status": 403,
+   "ms": 29
   },
   {
    "url": "https://kisetsu.jr-odekake.net/result/MMJ/A1005?lang=ja",
    "status": 404,
-   "ms": 149
+   "ms": 186
   },
   {
    "url": "https://weathernews.jp/koyo/area/kyoto/",
    "status": 200,
-   "ms": 1195
+   "ms": 1236
   },
   {
    "url": "https://www.japan-explorers.com/koyo/kyoto/",
    "status": 200,
-   "ms": 641
+   "ms": 671
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/",
    "status": 200,
-   "ms": 21
+   "ms": 473
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/2.html",
    "status": 200,
-   "ms": 42
+   "ms": 308
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/3.html",
    "status": 200,
-   "ms": 869
+   "ms": 896
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/4.html",
    "status": 200,
-   "ms": 885
+   "ms": 11
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/5.html",
    "status": 200,
-   "ms": 440
+   "ms": 309
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/6.html",
    "status": 200,
-   "ms": 481
+   "ms": 479
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/7.html",
    "status": 200,
-   "ms": 860
+   "ms": 473
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/8.html",
    "status": 200,
-   "ms": 591
+   "ms": 396
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/9.html",
    "status": 200,
-   "ms": 853
+   "ms": 914
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/10.html",
    "status": 200,
-   "ms": 463
+   "ms": 13
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/11.html",
    "status": 200,
-   "ms": 484
+   "ms": 299
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/12.html",
    "status": 200,
-   "ms": 867
+   "ms": 317
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/13.html",
    "status": 200,
-   "ms": 579
+   "ms": 298
   }
  ],
  "sources": [
   {
    "id": "souda",
-   "status": "ok",
-   "error": null,
+   "status": "error",
+   "error": "FetchError: HTTP 403 (access restricted) for https://souda-kyoto.jp/guide/season/koyo/modal.json",
    "count": 77,
    "matched": 77
   },
