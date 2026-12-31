@@ -1,25 +1,25 @@
 {
- "generated_at": "2026-12-31T10:03:18+09:00",
+ "generated_at": "2026-12-31T18:26:26+09:00",
  "requests": [
   {
    "url": "https://souda-kyoto.jp/guide/season/koyo/modal.json",
    "status": 200,
-   "ms": 230
+   "ms": 254
   },
   {
    "url": "https://weathernews.jp/koyo/area/kyoto/",
    "status": 200,
-   "ms": 1402
+   "ms": 1227
   },
   {
    "url": "https://www.japan-explorers.com/koyo/kyoto/",
    "status": 200,
-   "ms": 674
+   "ms": 1050
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/",
    "status": 200,
-   "ms": 8
+   "ms": 7
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/2.html",
@@ -29,57 +29,57 @@
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/3.html",
    "status": 200,
-   "ms": 10
+   "ms": 584
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/4.html",
    "status": 200,
-   "ms": 901
+   "ms": 10
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/5.html",
    "status": 200,
-   "ms": 547
+   "ms": 11
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/6.html",
    "status": 200,
-   "ms": 893
+   "ms": 912
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/7.html",
    "status": 200,
-   "ms": 919
+   "ms": 455
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/8.html",
    "status": 200,
-   "ms": 319
+   "ms": 887
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/9.html",
    "status": 200,
-   "ms": 910
+   "ms": 434
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/10.html",
    "status": 200,
-   "ms": 315
+   "ms": 434
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/11.html",
    "status": 200,
-   "ms": 916
+   "ms": 463
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/12.html",
    "status": 200,
-   "ms": 12
+   "ms": 883
   },
   {
    "url": "https://koyo.walkerplus.com/list/ar0726/13.html",
    "status": 200,
-   "ms": 908
+   "ms": 849
   }
  ],
  "sources": [
@@ -93,7 +93,7 @@
   {
    "id": "jr_odekake",
    "status": "error",
-   "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='kisetsu.jr-odekake.net', port=443): Max retries exceeded with url: /result/MMJ/A1005?lang=ja (Caused by ConnectTimeoutError(<HTTPSConnection(host='kisetsu.jr-odekake.net', port=443) at 0x7f5540f67bf0>, 'Connection to kisetsu.jr-odekake.net timed ",
+   "error": "FetchError: ConnectTimeout: HTTPSConnectionPool(host='kisetsu.jr-odekake.net', port=443): Max retries exceeded with url: /result/MMJ/A1005?lang=ja (Caused by ConnectTimeoutError(<HTTPSConnection(host='kisetsu.jr-odekake.net', port=443) at 0x7f1884153da0>, 'Connection to kisetsu.jr-odekake.net timed ",
    "count": 53,
    "matched": 53
   },
